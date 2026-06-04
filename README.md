@@ -20,7 +20,7 @@
 
 1. 克隆本仓库到本地：
 ```bash
-git clone https://github.com/YOUR_USERNAME/resume-evaluation-skill.git
+git clone https://github.com/lydiasmile/resume-evaluation-skill.git
 ```
 
 2. 将 `.cursor/skills/resume-evaluation` 文件夹复制到你 Cursor 项目的 `.cursor/skills/` 目录：
@@ -38,7 +38,7 @@ cp -r resume-evaluation-skill/.cursor/skills/resume-evaluation ~/.cursor/skills/
 ### 方式三：一键脚本
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/resume-evaluation-skill/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/lydiasmile/resume-evaluation-skill/main/scripts/install.sh | bash
 ```
 
 ## 使用方法
